@@ -7,6 +7,8 @@
 
 An offline, **semantic** desktop search engine. Index local files once, then find content by *meaning* — not just keywords — using a transformer model running entirely on your CPU via ONNX Runtime.
 
+![Antigravity Semantic Search UI](assets/screenshot.png)
+
 ## Why This Exists
 
 Windows Search and `grep` match exact strings. If you search for "memory allocation" they won't find a file that talks about "arena-based buffer management." This tool embeds every text chunk into a 384-dimensional vector space using a sentence transformer, quantizes the vectors to `int8`, and performs brute-force cosine similarity at search time using AVX2 SIMD intrinsics.

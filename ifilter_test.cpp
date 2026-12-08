@@ -8,11 +8,12 @@
 #pragma comment(lib, "ole32.lib")
 #pragma comment(lib, "oleaut32.lib")
 
-int main() {
+int wmain(int argc, wchar_t** argv) {
+    const wchar_t* target = (argc > 1) ? argv[1] : L"sample.pdf";
     CoInitialize(NULL);
     
     IFilter* pFilter = nullptr;
-    HRESULT hr = LoadIFilter(L"C:\\Users\\user\\Desktop\\aniket.pdf", 0, (void**)&pFilter);
+    HRESULT hr = LoadIFilter(target, 0, (void**)&pFilter);
     
     if (SUCCEEDED(hr)) {
         std::cout << "IFilter loaded successfully!\n";

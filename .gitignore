@@ -1,6 +1,12 @@
 *.exe
 *.obj
 *.bin
+*.lib
+*.dll
+*.onnx
+indexed_folders.json
+indices/
+build/
 __pycache__/
 *.pyc
 .DS_Store
