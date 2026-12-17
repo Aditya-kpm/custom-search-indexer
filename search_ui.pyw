@@ -14,7 +14,7 @@ DB_FILE = "indexed_folders.json"
 class SearchApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Antigravity Search")
+        self.root.title("Local Semantic Search")
         self.root.geometry("900x650")
         self.root.configure(bg="#1e1e1e")
         
@@ -39,7 +39,7 @@ class SearchApp:
         self.style.configure("Header.TLabel", font=("Segoe UI", 16, "bold"), padding=10)
         
         # Header
-        header = ttk.Label(root, text="Antigravity Semantic Search", style="Header.TLabel")
+        header = ttk.Label(root, text="Local Semantic Search", style="Header.TLabel")
         header.pack(fill=tk.X)
         
         # Main Frame
